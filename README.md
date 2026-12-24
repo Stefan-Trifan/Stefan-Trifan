@@ -15,7 +15,7 @@
 
 Repos donde practico sintaxis, ejercicios de clase y laboratorios por lenguaje:
 
-- Grado Superior (Legacy)
+- Formación Previa
   - **[JavaScript Workspace](https://github.com/Stefan-Trifan/javascript-workspace)** – Curso de JS moderno (DOM, BOM, APIs, módulos) + apuntes.
 
 - Año I
