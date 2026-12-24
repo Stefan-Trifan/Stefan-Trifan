@@ -15,8 +15,8 @@
 
 Repos donde practico sintaxis, ejercicios de clase y laboratorios por lenguaje:
 
-Grado Superior (2021)
-- **[JavaScript Workspace](https://github.com/Stefan-Trifan/javascript-workspace)** – Curso de JS moderno (DOM, BOM, APIs, módulos) + apuntes.
+- Grado Superior (2021)
+  - **[JavaScript Workspace](https://github.com/Stefan-Trifan/javascript-workspace)** – Curso de JS moderno (DOM, BOM, APIs, módulos) + apuntes.
 
 Año I (2024)
 - **[C Workspace](https://github.com/Stefan-Trifan/C-workspace)** - Proyectos en C, asignaturas y ejercicios.
